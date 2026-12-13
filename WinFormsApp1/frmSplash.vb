@@ -116,7 +116,7 @@ Partial Public Class frmSplash
 
     Private Function CheckDatabase() As Boolean
         Try
-            Using conn As MySqlConnection = Db.GetConnection()
+            Using conn As MySqlConnection = New MySqlConnection(Db.ConnStr)
                 conn.Open()
             End Using
             Return True

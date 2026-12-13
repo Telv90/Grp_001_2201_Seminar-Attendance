@@ -36,9 +36,9 @@ Partial Class frmSplash
         ' 
         lblTitle.BackColor = Color.Transparent
         lblTitle.ForeColor = Color.White
-        lblTitle.Location = New Point(333, 70)
+        lblTitle.Location = New Point(333, 74)
         lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(55, 21)
+        lblTitle.Size = New Size(55, 22)
         lblTitle.TabIndex = 0
         lblTitle.Text = "SummitSync"
         ' 
@@ -46,18 +46,18 @@ Partial Class frmSplash
         ' 
         lblTagline.BackColor = Color.Transparent
         lblTagline.ForeColor = Color.Transparent
-        lblTagline.Location = New Point(233, 119)
+        lblTagline.Location = New Point(233, 125)
         lblTagline.Name = "lblTagline"
-        lblTagline.Size = New Size(55, 21)
+        lblTagline.Size = New Size(55, 22)
         lblTagline.TabIndex = 1
         lblTagline.Text = "Sessions · Speakers · Attendees"
         ' 
         ' picSpinner
         ' 
         picSpinner.BackColor = Color.Transparent
-        picSpinner.Location = New Point(346, 212)
+        picSpinner.Location = New Point(346, 223)
         picSpinner.Name = "picSpinner"
-        picSpinner.Size = New Size(64, 64)
+        picSpinner.Size = New Size(64, 67)
         picSpinner.TabIndex = 2
         picSpinner.TabStop = False
         ' 
@@ -65,9 +65,9 @@ Partial Class frmSplash
         ' 
         lblStatus.BackColor = Color.Transparent
         lblStatus.ForeColor = Color.White
-        lblStatus.Location = New Point(361, 321)
+        lblStatus.Location = New Point(361, 338)
         lblStatus.Name = "lblStatus"
-        lblStatus.Size = New Size(55, 21)
+        lblStatus.Size = New Size(55, 22)
         lblStatus.TabIndex = 3
         lblStatus.Text = "Connecting to database..."
         ' 
@@ -81,9 +81,9 @@ Partial Class frmSplash
         ' 
         ' frmSplash
         ' 
-        AutoScaleDimensions = New SizeF(8.0F, 19.0F)
+        AutoScaleDimensions = New SizeF(8.0F, 20.0F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        ClientSize = New Size(762, 474)
         Controls.Add(lblStatus)
         Controls.Add(picSpinner)
         Controls.Add(lblTagline)

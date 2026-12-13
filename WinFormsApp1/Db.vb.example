@@ -1,0 +1,4 @@
+Public Module Db
+    Public Const ConnStr As String =
+        "server=localhost;PORT=3306;Database=database_name ;Uid=root;Pwd=YOUR_DATABASE_password;"
+        End Module
